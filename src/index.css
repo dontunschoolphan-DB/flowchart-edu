@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply font-nunito;
+  }
+  
+  body {
+    @apply font-nunito text-black;
+    /* Dot-grid pattern พื้นหลัง */
+    background-color: #f8fafc;
+    background-image: radial-gradient(circle, #cbd5e1 1px, transparent 1px);
+    background-size: 20px 20px;
+    background-attachment: fixed;
+  }
+  
+  * {
+    @apply font-nunito;
+  }
+}
+
+/* Neubrutalism Button */
+.btn-neo {
+  @apply border-[4px] border-black shadow-neo px-6 py-2 font-bold transition-all;
+  @apply active:shadow-neo-pressed active:translate-x-[4px] active:translate-y-[4px];
+  @apply hover:shadow-neo-hover cursor-pointer;
+}
+
+/* Neubrutalism Card */
+.card-neo {
+  @apply bg-white border-[4px] border-black shadow-neo p-6;
+}
+
+/* Input Neubrutalism */
+.input-neo {
+  @apply w-full border-[4px] border-black p-3 focus:outline-none font-bold text-lg;
+  @apply transition-colors active:shadow-neo-pressed;
+}
+
+/* Neubrutalism Heading */
+.heading-neo {
+  @apply font-black drop-shadow-[2px_2px_0px_rgba(0,0,0,1)];
+}
